@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>วิทยาศาสตร์ ม.1 · สรุปครบทุกบท</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&family=Noto+Serif+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117;--bg2:#161b22;--bg3:#1c2230;--surface:#21262d;
+  --border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.14);
+  --text:#e6edf3;--text2:#8b949e;--text3:#6e7681;
+  --accent:#56d364;--accent2:#85e89d;
+  --blue:#58a6ff;--green:#3fb950;--red:#f85149;
+  --purple:#bc8cff;--teal:#3fb9e0;--orange:#ff9500;
+  --amber:#e8a838;--pink:#f778ba;--lime:#a8f7a2;
+  --mono:'JetBrains Mono',monospace;
+  --thai:'Sarabun',sans-serif;
+  --serif:'Noto Serif Thai',serif;
+  --r:10px;--r-sm:6px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--thai);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:0;z-index:100;background:rgba(13,17,23,0.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 1.5rem}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:54px;gap:1rem}
+.nav-logo{font-size:13px;font-weight:500;color:var(--accent);letter-spacing:0.04em;white-space:nowrap;font-family:var(--mono)}
+.nav-links{display:flex;gap:0.1rem;overflow-x:auto;-ms-overflow-style:none;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{font-size:12px;color:var(--text2);text-decoration:none;padding:5px 10px;border-radius:6px;white-space:nowrap;transition:all .2s}
+.nav-links a:hover{color:var(--text);background:var(--surface)}
+.page{max-width:1100px;margin:0 auto;padding:0 1.5rem 4rem}
+.hero{padding:4rem 0 3rem;border-bottom:1px solid var(--border);margin-bottom:3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-60px;width:500px;height:500px;background:radial-gradient(circle,rgba(86,211,100,0.06) 0%,transparent 70%);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(86,211,100,0.1);border:1px solid rgba(86,211,100,0.22);color:var(--accent);font-size:12px;font-weight:500;padding:4px 12px;border-radius:20px;margin-bottom:1.2rem;font-family:var(--mono);letter-spacing:0.04em}
+.hero h1{font-family:var(--serif);font-size:clamp(26px,5vw,46px);font-weight:600;color:var(--text);line-height:1.2;margin-bottom:0.5rem}
+.hero-en{font-family:var(--mono);font-size:clamp(12px,2vw,15px);color:var(--text3);margin-bottom:1.2rem;letter-spacing:0.04em}
+.hero-desc{font-size:15px;color:var(--text2);max-width:620px;line-height:1.8}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.5rem}
+.chip{font-size:12px;color:var(--text2);background:var(--surface);border:1px solid var(--border);padding:4px 12px;border-radius:20px}
+.chapter-div{display:flex;align-items:center;gap:1rem;margin:3rem 0 2rem;padding:1rem 1.5rem;background:var(--bg2);border:1px solid var(--border2);border-radius:var(--r)}
+.chapter-icon{font-size:26px;line-height:1}
+.chapter-title{font-size:18px;font-weight:500;color:var(--text);font-family:var(--serif)}
+.chapter-sub{font-size:13px;color:var(--text3);font-family:var(--mono)}
+section{margin-bottom:3.5rem}
+.sec-header{display:flex;align-items:center;gap:12px;margin-bottom:1.5rem}
+.sec-num{font-family:var(--mono);font-size:11px;color:var(--accent);background:rgba(86,211,100,0.08);border:1px solid rgba(86,211,100,0.2);padding:2px 8px;border-radius:4px}
+.sec-title{font-size:20px;font-weight:500;color:var(--text)}
+.grid{display:grid;gap:1rem}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem 1.5rem}
+.card-a-green{border-top:2px solid var(--green)}
+.card-a-blue{border-top:2px solid var(--blue)}
+.card-a-yellow{border-top:2px solid var(--amber)}
+.card-a-purple{border-top:2px solid var(--purple)}
+.card-a-red{border-top:2px solid var(--red)}
+.card-a-teal{border-top:2px solid var(--teal)}
+.card-a-orange{border-top:2px solid var(--orange)}
+.card-a-pink{border-top:2px solid var(--pink)}
+.card-a-lime{border-top:2px solid var(--lime)}
+.card-a-accent{border-top:2px solid var(--accent)}
+.card-label{font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;color:var(--text3);font-family:var(--mono);margin-bottom:0.6rem}
+.card-body{font-size:14px;color:var(--text2);line-height:1.75}
+.eq-block{background:var(--bg3);border:1px solid var(--border2);border-left:3px solid var(--accent);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:0.65rem 1rem;margin:0.5rem 0;font-family:var(--mono);font-size:14px;font-weight:600;color:var(--text);letter-spacing:0.02em}
+.eq-block.blue{border-left-color:var(--blue)}.eq-block.green{border-left-color:var(--green)}.eq-block.purple{border-left-color:var(--purple)}.eq-block.red{border-left-color:var(--red)}.eq-block.orange{border-left-color:var(--orange)}.eq-block.teal{border-left-color:var(--teal)}.eq-block.amber{border-left-color:var(--amber)}.eq-block.pink{border-left-color:var(--pink)}
+.eq-sub{font-size:12px;color:var(--text3);font-family:var(--mono);margin-top:3px}
+.badge{display:inline-flex;align-items:center;font-size:12px;padding:2px 9px;border-radius:12px;font-weight:500;margin:2px}
+.badge-green{background:rgba(63,185,80,0.1);color:var(--green);border:1px solid rgba(63,185,80,0.2)}
+.badge-blue{background:rgba(88,166,255,0.1);color:var(--blue);border:1px solid rgba(88,166,255,0.2)}
+.badge-red{background:rgba(248,81,73,0.1);color:var(--red);border:1px solid rgba(248,81,73,0.2)}
+.badge-purple{background:rgba(188,140,255,0.1);color:var(--purple);border:1px solid rgba(188,140,255,0.2)}
+.badge-teal{background:rgba(63,185,224,0.1);color:var(--teal);border:1px solid rgba(63,185,224,0.2)}
+.badge-amber{background:rgba(232,168,56,0.1);color:var(--amber);border:1px solid rgba(232,168,56,0.2)}
+.badge-orange{background:rgba(255,149,0,0.1);color:var(--orange);border:1px solid rgba(255,149,0,0.2)}
+.badge-pink{background:rgba(247,120,186,0.1);color:var(--pink);border:1px solid rgba(247,120,186,0.2)}
+.badge-lime{background:rgba(168,247,162,0.1);color:var(--lime);border:1px solid rgba(168,247,162,0.2)}
+.badge-accent{background:rgba(86,211,100,0.1);color:var(--accent);border:1px solid rgba(86,211,100,0.2)}
+hr.div{border:none;border-top:1px solid var(--border);margin:1rem 0}
+.callout{background:rgba(86,211,100,0.05);border:1px solid rgba(86,211,100,0.18);border-left:3px solid var(--accent);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:0.75rem 1rem;font-size:14px;color:var(--text2);margin:0.75rem 0;line-height:1.7}
+.callout.blue{background:rgba(88,166,255,0.05);border-color:rgba(88,166,255,0.18);border-left-color:var(--blue)}
+.callout.amber{background:rgba(232,168,56,0.05);border-color:rgba(232,168,56,0.18);border-left-color:var(--amber)}
+.callout.red{background:rgba(248,81,73,0.05);border-color:rgba(248,81,73,0.18);border-left-color:var(--red)}
+.callout.purple{background:rgba(188,140,255,0.05);border-color:rgba(188,140,255,0.18);border-left-color:var(--purple)}
+.callout.teal{background:rgba(63,185,224,0.05);border-color:rgba(63,185,224,0.18);border-left-color:var(--teal)}
+.callout.orange{background:rgba(255,149,0,0.05);border-color:rgba(255,149,0,0.18);border-left-color:var(--orange)}
+.table-wrap{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);overflow:auto}
+.sum-table{width:100%;border-collapse:collapse;font-size:13px}
+.sum-table th{background:var(--bg3);color:var(--text3);font-size:11px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;padding:9px 12px;font-family:var(--mono);text-align:left;border-bottom:2px solid var(--border2)}
+.sum-table td{padding:9px 12px;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:middle}
+.sum-table tr:last-child td{border-bottom:none}
+.sum-table tr:hover td{background:var(--bg3)}
+.problem{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:1rem}
+.problem-head{padding:1rem 1.25rem;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;user-select:none;transition:background .2s}
+.problem-head:hover{background:var(--bg3)}
+.problem-num{font-family:var(--mono);font-size:11px;color:var(--accent);background:rgba(86,211,100,0.08);border:1px solid rgba(86,211,100,0.2);padding:2px 8px;border-radius:4px;white-space:nowrap;flex-shrink:0}
+.problem-q{font-size:14px;color:var(--text);line-height:1.65;flex:1}
+.toggle-icon{font-size:18px;color:var(--text3);flex-shrink:0;line-height:1}
+.problem-body{border-top:1px solid var(--border);padding:1.25rem;display:none}
+.problem-body.open{display:block}
+.step{display:flex;gap:12px;margin:8px 0;font-size:14px}
+.step-num{min-width:24px;height:24px;border-radius:50%;background:var(--accent);color:#000;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--mono);margin-top:2px}
+.step-text{color:var(--text2);line-height:1.7}
+.answer-box{background:rgba(63,185,80,0.06);border:1px solid rgba(63,185,80,0.25);border-radius:var(--r-sm);padding:0.75rem 1rem;margin-top:1rem}
+.answer-label{font-size:11px;font-weight:500;color:var(--green);font-family:var(--mono);letter-spacing:0.05em;margin-bottom:4px}
+.answer-val{color:var(--text);font-family:var(--mono);font-size:14px;font-weight:600}
+.given-box{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.7rem 1rem;margin-bottom:0.75rem;font-size:13px;color:var(--text2);font-family:var(--mono)}
+canvas{display:block;border-radius:var(--r-sm)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--surface);border-radius:3px}
+footer{border-top:1px solid var(--border);padding:2rem 0;text-align:center;color:var(--text3);font-size:13px}
+.two-col{columns:2;gap:1.2rem;font-size:13px;color:var(--text2);line-height:1.85}
+@media(max-width:480px){.two-col{columns:1}}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0.7rem}
+.mini-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.75rem;text-align:center}
+.mini-icon{font-size:24px;margin-bottom:4px}
+.mini-title{font-size:13px;font-weight:500;color:var(--text);margin-bottom:2px}
+.mini-desc{font-size:12px;color:var(--text3);line-height:1.5}
+.compare-row{display:flex;gap:1rem;flex-wrap:wrap}
+.compare-col{flex:1;min-width:160px;background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-sm);padding:0.9rem}
+.compare-title{font-size:13px;font-weight:500;color:var(--text);margin-bottom:0.5rem;padding-bottom:0.4rem;border-bottom:1px solid var(--border)}
+.compare-body{font-size:12px;color:var(--text2);line-height:1.75}
+@media(max-width:640px){
+  .page{padding:0 1rem 3rem}
+  .hero{padding:2.5rem 0 2rem}
+  .hero h1{font-size:24px}
+  .problem-q{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">วิทย์ ม.1</div>
+    <div class="nav-links">
+      <a href="#cell">เซลล์</a>
+      <a href="#classify">จำแนก</a>
+      <a href="#ecology">นิเวศ</a>
+      <a href="#matter">สาร</a>
+      <a href="#change">การเปลี่ยนแปลง</a>
+      <a href="#force">แรง</a>
+      <a href="#atmo">บรรยากาศ</a>
+      <a href="#solar">สุริยะ</a>
+      <a href="#summary">สรุป</a>
+      <a href="#problems">โจทย์</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page">
+
+<!-- HERO -->
+<div class="hero reveal">
+  <div class="hero-badge">วิทยาศาสตร์ ม.1 · ครบทุกบท</div>
+  <h1>วิทยาศาสตร์<br>มัธยมศึกษาปีที่ 1</h1>
+  <div class="hero-en">Science Grade 7 · Complete Summary</div>
+  <p class="hero-desc">สรุปเนื้อหาวิทยาศาสตร์ ม.1 ครบทุกบท ตั้งแต่เซลล์ การจำแนกสิ่งมีชีวิต นิเวศวิทยา สารและการเปลี่ยนแปลง แรงและการเคลื่อนที่ บรรยากาศ จนถึงระบบสุริยะ</p>
+  <div class="hero-chips">
+    <span class="chip">เซลล์สิ่งมีชีวิต</span>
+    <span class="chip">การจำแนกสิ่งมีชีวิต</span>
+    <span class="chip">ระบบนิเวศ</span>
+    <span class="chip">สารและสมบัติ</span>
+    <span class="chip">การเปลี่ยนแปลงของสาร</span>
+    <span class="chip">แรงและการเคลื่อนที่</span>
+    <span class="chip">บรรยากาศ</span>
+    <span class="chip">ระบบสุริยะ</span>
+  </div>
+</div>
+
+<!-- ===== CHAPTER 1: CELL ===== -->
+<div class="chapter-div reveal" id="cell">
+  <div class="chapter-icon">🔬</div>
+  <div>
+    <div class="chapter-title">บทที่ 1 — เซลล์ของสิ่งมีชีวิต</div>
+    <div class="chapter-sub">Cell · หน่วยพื้นฐานของสิ่งมีชีวิตทุกชนิด</div>
+  </div>
+</div>
+
+<section id="cell-content" class="reveal">
+  <div class="sec-header"><span class="sec-num">01</span><h2 class="sec-title">โครงสร้างเซลล์</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-green">
+      <div class="card-label">เซลล์พืช vs เซลล์สัตว์</div>
+      <div class="compare-row" style="margin-top:0.5rem">
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--green)">🌿 เซลล์พืช</div>
+          <div class="compare-body">
+            <div>✓ ผนังเซลล์</div>
+            <div>✓ คลอโรพลาสต์</div>
+            <div>✓ แวคิวโอลใหญ่</div>
+            <div>✓ เยื่อหุ้มเซลล์</div>
+            <div>✓ นิวเคลียส</div>
+            <div>✓ ไมโทคอนเดรีย</div>
+          </div>
+        </div>
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--blue)">🐾 เซลล์สัตว์</div>
+          <div class="compare-body">
+            <div>✗ ไม่มีผนังเซลล์</div>
+            <div>✗ ไม่มีคลอโรพลาสต์</div>
+            <div>✗ แวคิวโอลเล็กหรือไม่มี</div>
+            <div>✓ เยื่อหุ้มเซลล์</div>
+            <div>✓ นิวเคลียส</div>
+            <div>✓ ไมโทคอนเดรีย</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card card-a-purple">
+      <div class="card-label">ส่วนประกอบสำคัญของเซลล์</div>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--purple)">นิวเคลียส</strong><span style="color:var(--text2)"> — ควบคุมการทำงานของเซลล์ เก็บ DNA</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--green)">เยื่อหุ้มเซลล์</strong><span style="color:var(--text2)"> — ควบคุมการผ่านเข้าออกของสาร</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--teal)">ไซโทพลาซึม</strong><span style="color:var(--text2)"> — ของเหลวภายในเซลล์ หุ้มออร์แกเนลล์</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--amber)">ไมโทคอนเดรีย</strong><span style="color:var(--text2)"> — สร้างพลังงาน ATP</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--lime)">คลอโรพลาสต์</strong><span style="color:var(--text2)"> — สังเคราะห์แสง (เฉพาะพืช)</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.6rem 0.8rem;font-size:13px">
+          <strong style="color:var(--red)">ผนังเซลล์</strong><span style="color:var(--text2)"> — เซลลูโลส คงรูปทรง (เฉพาะพืช)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cell canvas diagram -->
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">แผนผังเซลล์พืช (คลิกเพื่อดูเซลล์สัตว์)</div>
+    <canvas id="cell-canvas" height="220" style="width:100%;background:var(--bg3);margin-top:0.6rem;cursor:pointer"></canvas>
+    <div id="cell-mode-label" style="font-size:12px;color:var(--text3);margin-top:0.5rem;font-family:var(--mono)">กำลังแสดง: เซลล์พืช — คลิกเพื่อสลับ</div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-teal">
+      <div class="card-label">ระดับการจัดระเบียบ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:2.2;margin-top:0.3rem">
+        <div style="display:flex;align-items:center;gap:8px"><span class="badge badge-teal">1</span> เซลล์ (Cell)</div>
+        <div style="padding-left:20px;color:var(--text3)">↓</div>
+        <div style="display:flex;align-items:center;gap:8px"><span class="badge badge-teal">2</span> เนื้อเยื่อ (Tissue)</div>
+        <div style="padding-left:20px;color:var(--text3)">↓</div>
+        <div style="display:flex;align-items:center;gap:8px"><span class="badge badge-teal">3</span> อวัยวะ (Organ)</div>
+        <div style="padding-left:20px;color:var(--text3)">↓</div>
+        <div style="display:flex;align-items:center;gap:8px"><span class="badge badge-teal">4</span> ระบบอวัยวะ</div>
+        <div style="padding-left:20px;color:var(--text3)">↓</div>
+        <div style="display:flex;align-items:center;gap:8px"><span class="badge badge-teal">5</span> สิ่งมีชีวิต</div>
+      </div>
+    </div>
+    <div class="card card-a-amber">
+      <div class="card-label">กระบวนการสังเคราะห์แสง</div>
+      <div class="eq-block amber" style="font-size:12px">6CO₂ + 6H₂O + แสง → C₆H₁₂O₆ + 6O₂</div>
+      <div class="card-body" style="font-size:13px;margin-top:0.5rem;line-height:1.8">
+        <div>• เกิดในคลอโรพลาสต์</div>
+        <div>• ใช้พลังงานจากแสงอาทิตย์</div>
+        <div>• ผลผลิต: น้ำตาลกลูโคส + O₂</div>
+        <div>• O₂ ที่ได้ = ออกซิเจนที่เราหายใจ</div>
+      </div>
+    </div>
+    <div class="card card-a-orange">
+      <div class="card-label">การหายใจระดับเซลล์</div>
+      <div class="eq-block orange" style="font-size:12px">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + พลังงาน</div>
+      <div class="card-body" style="font-size:13px;margin-top:0.5rem;line-height:1.8">
+        <div>• เกิดในไมโทคอนเดรีย</div>
+        <div>• เกิดทั้งในพืชและสัตว์</div>
+        <div>• สร้าง ATP (พลังงาน)</div>
+        <div>• เกิดตลอด 24 ชั่วโมง</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 2: CLASSIFICATION ===== -->
+<div class="chapter-div reveal" id="classify">
+  <div class="chapter-icon">🌿</div>
+  <div>
+    <div class="chapter-title">บทที่ 2 — การจำแนกสิ่งมีชีวิต</div>
+    <div class="chapter-sub">Classification of Living Things · 5 อาณาจักร</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">02</span><h2 class="sec-title">5 อาณาจักรของสิ่งมีชีวิต</h2></div>
+
+  <div class="mini-grid" style="margin-bottom:1rem">
+    <div class="mini-card">
+      <div class="mini-icon">🦠</div>
+      <div class="mini-title">Monera</div>
+      <div class="mini-desc">แบคทีเรีย สาหร่ายสีเขียวแกมน้ำเงิน ไม่มีเยื่อหุ้มนิวเคลียส</div>
+    </div>
+    <div class="mini-card">
+      <div class="mini-icon">🦷</div>
+      <div class="mini-title">Protista</div>
+      <div class="mini-desc">อะมีบา พารามีเซียม สาหร่ายเซลล์เดียว มีเยื่อหุ้มนิวเคลียส</div>
+    </div>
+    <div class="mini-card">
+      <div class="mini-icon">🍄</div>
+      <div class="mini-title">Fungi</div>
+      <div class="mini-desc">รา เห็ด ยีสต์ ดูดซึมอาหาร ไม่สังเคราะห์แสง</div>
+    </div>
+    <div class="mini-card">
+      <div class="mini-icon">🌱</div>
+      <div class="mini-title">Plantae</div>
+      <div class="mini-desc">พืชทุกชนิด สังเคราะห์แสงได้ มีผนังเซลล์</div>
+    </div>
+    <div class="mini-card">
+      <div class="mini-icon">🐾</div>
+      <div class="mini-title">Animalia</div>
+      <div class="mini-desc">สัตว์ทุกชนิด กินอาหาร ไม่มีผนังเซลล์</div>
+    </div>
+  </div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-green">
+      <div class="card-label">ลำดับการจำแนก (Taxonomy)</div>
+      <div style="font-size:13px;color:var(--text2);line-height:2;margin-top:0.3rem">
+        <div><span class="badge badge-accent">อาณาจักร</span> Kingdom — กว้างที่สุด</div>
+        <div><span class="badge badge-green">ไฟลัม</span> Phylum</div>
+        <div><span class="badge badge-teal">ชั้น</span> Class</div>
+        <div><span class="badge badge-blue">อันดับ</span> Order</div>
+        <div><span class="badge badge-purple">วงศ์</span> Family</div>
+        <div><span class="badge badge-amber">สกุล</span> Genus</div>
+        <div><span class="badge badge-red">ชนิด</span> Species — แคบที่สุด</div>
+      </div>
+      <div class="callout" style="margin-top:0.75rem;font-size:12px">จำง่าย: <strong style="color:var(--text)">ก ไ ช อ ว ส ช</strong> = กิน ไข่ ช้า อยาก วิ่ง สุด ชีวิต</div>
+    </div>
+    <div class="card card-a-blue">
+      <div class="card-label">ตัวอย่างการจำแนกสัตว์มีกระดูกสันหลัง</div>
+      <div class="table-wrap" style="margin-top:0.5rem">
+        <table class="sum-table">
+          <thead><tr><th>กลุ่ม</th><th>ตัวอย่าง</th><th>พิเศษ</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge-blue">ปลา</span></td><td>ปลาทอง ฉลาม</td><td>หายใจด้วยเหงือก</td></tr>
+            <tr><td><span class="badge badge-green">สัตว์สะเทินน้ำสะเทินบก</span></td><td>กบ คางคก</td><td>ไข่ไม่มีเปลือก</td></tr>
+            <tr><td><span class="badge badge-amber">สัตว์เลื้อยคลาน</span></td><td>จระเข้ งู</td><td>ผิวหนังเกล็ด</td></tr>
+            <tr><td><span class="badge badge-teal">นก</span></td><td>นกพิราบ นกอินทรี</td><td>ขน ปีก อุ่น</td></tr>
+            <tr><td><span class="badge badge-purple">สัตว์เลี้ยงลูกด้วยนม</span></td><td>สุนัข มนุษย์</td><td>ให้นม ขน</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-a-lime">
+    <div class="card-label">การจำแนกพืช</div>
+    <div class="grid g4" style="margin-top:0.5rem">
+      <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.8rem;text-align:center">
+        <div style="font-size:20px;margin-bottom:4px">🌾</div>
+        <div style="font-size:13px;font-weight:500;color:var(--text)">พืชไม่มีท่อลำเลียง</div>
+        <div style="font-size:12px;color:var(--text3)">มอส ลิเวอร์เวิร์ต</div>
+      </div>
+      <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.8rem;text-align:center">
+        <div style="font-size:20px;margin-bottom:4px">🌿</div>
+        <div style="font-size:13px;font-weight:500;color:var(--text)">พืชมีท่อลำเลียง ไม่มีเมล็ด</div>
+        <div style="font-size:12px;color:var(--text3)">เฟิน หวาย</div>
+      </div>
+      <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.8rem;text-align:center">
+        <div style="font-size:20px;margin-bottom:4px">🌲</div>
+        <div style="font-size:13px;font-weight:500;color:var(--text)">พืชเมล็ดเปลือย</div>
+        <div style="font-size:12px;color:var(--text3)">สน จุนิเปอร์</div>
+      </div>
+      <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.8rem;text-align:center">
+        <div style="font-size:20px;margin-bottom:4px">🌸</div>
+        <div style="font-size:13px;font-weight:500;color:var(--text)">พืชดอก</div>
+        <div style="font-size:12px;color:var(--text3)">ดอกไม้ ผัก ผลไม้</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 3: ECOLOGY ===== -->
+<div class="chapter-div reveal" id="ecology">
+  <div class="chapter-icon">🌍</div>
+  <div>
+    <div class="chapter-title">บทที่ 3 — ระบบนิเวศ</div>
+    <div class="chapter-sub">Ecology · ความสัมพันธ์ระหว่างสิ่งมีชีวิตกับสิ่งแวดล้อม</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">03</span><h2 class="sec-title">องค์ประกอบและความสัมพันธ์</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-teal">
+      <div class="card-label">องค์ประกอบของระบบนิเวศ</div>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem">
+          <div style="font-size:13px;font-weight:500;color:var(--teal)">สิ่งมีชีวิต (Biotic)</div>
+          <div style="font-size:12px;color:var(--text3);margin-top:2px">ผู้ผลิต (พืช) → ผู้บริโภค (สัตว์) → ผู้ย่อยสลาย (แบคทีเรีย รา)</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem">
+          <div style="font-size:13px;font-weight:500;color:var(--amber)">สิ่งไม่มีชีวิต (Abiotic)</div>
+          <div style="font-size:12px;color:var(--text3);margin-top:2px">แสง น้ำ อุณหภูมิ อากาศ ดิน แร่ธาตุ</div>
+        </div>
+      </div>
+      <hr class="div">
+      <div class="card-label">ลำดับขั้นของระบบนิเวศ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.9;margin-top:0.3rem">
+        <div>บุคคล → ประชากร → กลุ่มสิ่งมีชีวิต → ระบบนิเวศ → ชีวมณฑล</div>
+      </div>
+    </div>
+    <div class="card card-a-green">
+      <div class="card-label">ห่วงโซ่อาหาร & สายใยอาหาร</div>
+      <canvas id="food-chain-canvas" height="130" style="width:100%;background:var(--bg3);margin:0.5rem 0"></canvas>
+      <div class="card-body" style="font-size:13px;line-height:1.8">
+        <div><strong style="color:var(--green)">ห่วงโซ่อาหาร:</strong> ผู้ผลิต → ผู้บริโภคลำดับ 1 → ลำดับ 2 → ลำดับ 3</div>
+        <div><strong style="color:var(--teal)">สายใยอาหาร:</strong> ห่วงโซ่อาหารหลายห่วงโซ่รวมกัน</div>
+        <div><strong style="color:var(--amber)">พีระมิดพลังงาน:</strong> ลดลง 90% ในแต่ละลำดับ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-purple">
+      <div class="card-label">ความสัมพันธ์ระหว่างสิ่งมีชีวิต</div>
+      <div style="font-size:13px;color:var(--text2);line-height:2;margin-top:0.3rem">
+        <div><span class="badge badge-green">ภาวะพึ่งพา</span> ต่างฝ่ายต่างได้ประโยชน์</div>
+        <div><span class="badge badge-teal">ภาวะอิงอาศัย</span> ฝ่ายหนึ่งได้ อีกฝ่ายเฉยๆ</div>
+        <div><span class="badge badge-amber">ภาวะล่าเหยื่อ</span> นักล่า vs เหยื่อ</div>
+        <div><span class="badge badge-red">ภาวะปรสิต</span> ปรสิตได้ โฮสต์เสีย</div>
+        <div><span class="badge badge-blue">ภาวะแก่งแย่ง</span> ต่างฝ่ายต่างเสีย</div>
+      </div>
+    </div>
+    <div class="card card-a-orange">
+      <div class="card-label">วัฏจักรสาร</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--orange)">วัฏจักรน้ำ:</strong> ระเหย → กลั่นตัว → ตกตะกอน</div>
+        <div><strong style="color:var(--orange)">วัฏจักรคาร์บอน:</strong> CO₂ ↔ สิ่งมีชีวิต ↔ หิน</div>
+        <div><strong style="color:var(--orange)">วัฏจักรไนโตรเจน:</strong> N₂ → แอมโมเนีย → ไนเตรต → พืช</div>
+      </div>
+    </div>
+    <div class="card card-a-red">
+      <div class="card-label">ปัญหาสิ่งแวดล้อม ม.1</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div>🌡 <strong style="color:var(--red)">ภาวะเรือนกระจก</strong> → โลกร้อน</div>
+        <div>🏭 <strong style="color:var(--red)">ฝนกรด</strong> → SO₂, NOₓ ในอากาศ</div>
+        <div>🌿 <strong style="color:var(--red)">การทำลายป่า</strong> → สูญเสียความหลากหลาย</div>
+        <div>♻ <strong style="color:var(--green)">แก้ไข:</strong> 3R — Reduce Reuse Recycle</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 4: MATTER ===== -->
+<div class="chapter-div reveal" id="matter">
+  <div class="chapter-icon">⚗️</div>
+  <div>
+    <div class="chapter-title">บทที่ 4 — สารและสมบัติของสาร</div>
+    <div class="chapter-sub">Matter & Properties · สสารทุกอย่างรอบตัวเรา</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">04</span><h2 class="sec-title">สถานะและสมบัติของสาร</h2></div>
+
+  <div class="grid g3" style="margin-bottom:1rem">
+    <div class="card card-a-blue">
+      <div class="card-label">สถานะของสาร</div>
+      <canvas id="state-canvas" height="120" style="width:100%;background:var(--bg3);margin:0.5rem 0"></canvas>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85">
+        <div><span class="badge badge-blue">ของแข็ง</span> อนุภาคอยู่ชิดกัน รูปทรงคงที่</div>
+        <div><span class="badge badge-teal">ของเหลว</span> อนุภาคห่างกว่า ไหลได้</div>
+        <div><span class="badge badge-orange">แก๊ส</span> อนุภาคห่างมาก เต็มภาชนะ</div>
+      </div>
+    </div>
+    <div class="card card-a-teal">
+      <div class="card-label">การเปลี่ยนสถานะ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:2;margin-top:0.5rem">
+        <div><span class="badge badge-amber">หลอมเหลว</span> ของแข็ง → ของเหลว</div>
+        <div><span class="badge badge-amber">แข็งตัว</span> ของเหลว → ของแข็ง</div>
+        <div><span class="badge badge-orange">ระเหย</span> ของเหลว → แก๊ส</div>
+        <div><span class="badge badge-blue">ควบแน่น</span> แก๊ส → ของเหลว</div>
+        <div><span class="badge badge-purple">ระเหิด</span> ของแข็ง → แก๊ส โดยตรง</div>
+        <div><span class="badge badge-purple">การระเหิดกลับ</span> แก๊ส → ของแข็ง</div>
+      </div>
+    </div>
+    <div class="card card-a-purple">
+      <div class="card-label">สมบัติของสาร</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--purple)">สมบัติทางกายภาพ</strong></div>
+        <div>สี กลิ่น รส จุดเดือด จุดหลอมเหลว ความหนาแน่น การนำไฟฟ้า</div>
+        <hr class="div">
+        <div><strong style="color:var(--red)">สมบัติทางเคมี</strong></div>
+        <div>การติดไฟ การเป็นกรด-เบส การทำปฏิกิริยากับสารอื่น</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g2">
+    <div class="card card-a-amber">
+      <div class="card-label">สารบริสุทธิ์ vs สารผสม</div>
+      <div class="compare-row" style="margin-top:0.5rem">
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--amber)">สารบริสุทธิ์</div>
+          <div class="compare-body">
+            <div>• สารเดียว</div>
+            <div>• จุดเดือด/หลอมเหลวคงที่</div>
+            <div>• <strong>ธาตุ:</strong> H₂ O₂ Fe Au</div>
+            <div>• <strong>สารประกอบ:</strong> H₂O NaCl CO₂</div>
+          </div>
+        </div>
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--blue)">สารผสม</div>
+          <div class="compare-body">
+            <div>• หลายสารรวมกัน</div>
+            <div>• จุดเดือดไม่คงที่</div>
+            <div>• <strong>เนื้อเดียว:</strong> น้ำเกลือ</div>
+            <div>• <strong>เนื้อผสม:</strong> น้ำสลัด</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card card-a-green">
+      <div class="card-label">การแยกสาร</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--green)">การกรอง</strong> — แยกของแข็งออกจากของเหลว</div>
+        <div><strong style="color:var(--blue)">การระเหย</strong> — แยกตัวละลายออกจากตัวทำละลาย</div>
+        <div><strong style="color:var(--teal)">การกลั่น</strong> — แยกของเหลวผสมที่มีจุดเดือดต่างกัน</div>
+        <div><strong style="color:var(--purple)">โครมาโทกราฟี</strong> — แยกสารที่ละลายน้ำได้โดยดูดซึมต่างกัน</div>
+        <div><strong style="color:var(--amber)">การตกผลึก</strong> — แยกสารออกจากสารละลาย</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 5: CHANGES ===== -->
+<div class="chapter-div reveal" id="change">
+  <div class="chapter-icon">🔥</div>
+  <div>
+    <div class="chapter-title">บทที่ 5 — การเปลี่ยนแปลงของสาร</div>
+    <div class="chapter-sub">Changes of Matter · กายภาพ vs เคมี</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">05</span><h2 class="sec-title">การเปลี่ยนแปลงทางกายภาพและเคมี</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-blue">
+      <div class="card-label">การเปลี่ยนแปลงทางกายภาพ</div>
+      <div class="callout blue" style="margin-bottom:0.75rem">ไม่เกิดสารใหม่ — กลับสู่สภาพเดิมได้</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85">
+        <div>• น้ำแข็งละลาย → กลับเป็นน้ำแข็งได้</div>
+        <div>• การพับกระดาษ การบดหิน</div>
+        <div>• การละลายของน้ำตาลในน้ำ</div>
+        <div>• การเปลี่ยนสถานะทุกชนิด</div>
+        <div>• แสง เสียง ความร้อนไม่ใช่สาร</div>
+      </div>
+    </div>
+    <div class="card card-a-red">
+      <div class="card-label">การเปลี่ยนแปลงทางเคมี</div>
+      <div class="callout red" style="margin-bottom:0.75rem">เกิดสารใหม่ — มักกลับสู่สภาพเดิมยาก</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85">
+        <div>• การเผาไหม้ (กระดาษ ไม้ ถ่าน)</div>
+        <div>• การสนิม (Fe + O₂ → Fe₂O₃)</div>
+        <div>• การหมัก (น้ำตาล → แอลกอฮอล์)</div>
+        <div>• ไข่สุก (โปรตีนเปลี่ยนโครงสร้าง)</div>
+        <div>• กรด + เบส → เกลือ + น้ำ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-amber">
+      <div class="card-label">กรด-เบส (Acid-Base)</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--red)">กรด (Acid)</strong></div>
+        <div>pH &lt; 7, รสเปรี้ยว, เปลี่ยนลิตมัสน้ำเงิน→แดง</div>
+        <div>เช่น น้ำส้มสายชู (CH₃COOH) น้ำมะนาว</div>
+        <hr class="div">
+        <div><strong style="color:var(--blue)">เบส (Base)</strong></div>
+        <div>pH &gt; 7, รสขม ลื่น, เปลี่ยนลิตมัสแดง→น้ำเงิน</div>
+        <div>เช่น โซดาไฟ (NaOH) แอมโมเนีย</div>
+        <hr class="div">
+        <div><span class="badge badge-green">กลาง</span> pH = 7 เช่น น้ำบริสุทธิ์</div>
+      </div>
+    </div>
+    <div class="card card-a-teal">
+      <div class="card-label">ตัวบ่งชี้กรด-เบส (Indicator)</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--teal)">กระดาษลิตมัส</strong></div>
+        <div>กรด → แดง | เบส → น้ำเงิน</div>
+        <hr class="div">
+        <div><strong style="color:var(--purple)">ฟีนอล์ฟทาลีน</strong></div>
+        <div>กรด → ไม่มีสี | เบส → ชมพู-แดง</div>
+        <hr class="div">
+        <div><strong style="color:var(--amber)">เมทิลออเรนจ์</strong></div>
+        <div>กรด → แดง | เบส → เหลือง</div>
+        <hr class="div">
+        <div><strong style="color:var(--green)">กะหล่ำปลีม่วง</strong></div>
+        <div>กรด → แดง | เบส → เขียว-เหลือง</div>
+      </div>
+    </div>
+    <div class="card card-a-orange">
+      <div class="card-label">ปฏิกิริยาเคมีที่ควรรู้</div>
+      <div class="eq-block amber" style="font-size:12px">C + O₂ → CO₂</div>
+      <div class="eq-sub" style="margin-bottom:6px">การเผาไหม้ถ่าน</div>
+      <div class="eq-block orange" style="font-size:12px">4Fe + 3O₂ → 2Fe₂O₃</div>
+      <div class="eq-sub" style="margin-bottom:6px">การเกิดสนิมเหล็ก</div>
+      <div class="eq-block green" style="font-size:12px">NaOH + HCl → NaCl + H₂O</div>
+      <div class="eq-sub">กรด + เบส → เกลือ + น้ำ (สะเทิน)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 6: FORCE ===== -->
+<div class="chapter-div reveal" id="force">
+  <div class="chapter-icon">⚡</div>
+  <div>
+    <div class="chapter-title">บทที่ 6 — แรงและการเคลื่อนที่</div>
+    <div class="chapter-sub">Force & Motion · กลศาสตร์เบื้องต้น</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">06</span><h2 class="sec-title">แรง ความเร็ว และการเคลื่อนที่</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-blue">
+      <div class="card-label">สมการพื้นฐาน</div>
+      <div class="eq-block blue">ความเร็ว = ระยะทาง / เวลา</div>
+      <div class="eq-block blue" style="font-size:13px">v = s / t</div>
+      <div class="eq-sub" style="margin-bottom:0.75rem">v = m/s, s = m, t = s</div>
+      <div class="eq-block green">แรงลัพธ์ = มวล × ความเร่ง</div>
+      <div class="eq-block green" style="font-size:13px">F = m × a</div>
+      <div class="eq-sub" style="margin-bottom:0.75rem">F = N, m = kg, a = m/s²</div>
+      <div class="eq-block amber">น้ำหนัก = มวล × g</div>
+      <div class="eq-block amber" style="font-size:13px">W = m × g &nbsp;(g ≈ 10 m/s²)</div>
+    </div>
+    <div class="card card-a-purple">
+      <div class="card-label">กฎการเคลื่อนที่ของนิวตัน</div>
+      <div style="display:flex;flex-direction:column;gap:0.6rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--purple);margin-bottom:3px">กฎข้อ 1 — ความเฉื่อย</div>
+          <div style="font-size:13px;color:var(--text2)">วัตถุจะอยู่นิ่งหรือเคลื่อนที่สม่ำเสมอ ถ้าไม่มีแรงลัพธ์มากระทำ</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--blue);margin-bottom:3px">กฎข้อ 2 — F = ma</div>
+          <div style="font-size:13px;color:var(--text2)">แรงลัพธ์ = มวล × ความเร่ง</div>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.75rem">
+          <div style="font-size:13px;font-weight:500;color:var(--green);margin-bottom:3px">กฎข้อ 3 — แรงกิริยา-ปฏิกิริยา</div>
+          <div style="font-size:13px;color:var(--text2)">แรงกระทำและแรงสนองเท่ากันแต่ทิศตรงข้าม</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive velocity -->
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">คำนวณความเร็วและระยะทาง</div>
+    <canvas id="motion-canvas" height="120" style="width:100%;background:var(--bg3);margin-top:0.6rem"></canvas>
+    <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:0.75rem">
+      <div style="display:flex;align-items:center;gap:8px;font-size:13px">
+        <label style="color:var(--text2);min-width:70px">ความเร็ว (m/s)</label>
+        <input type="range" id="vel-v" min="1" max="20" value="5" style="-webkit-appearance:none;appearance:none;width:100px;height:4px;border-radius:2px;background:var(--surface);outline:none;cursor:pointer">
+        <span id="vel-v-out" style="color:var(--accent2);font-family:var(--mono);font-size:12px;min-width:30px">5</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;font-size:13px">
+        <label style="color:var(--text2);min-width:60px">เวลา (s)</label>
+        <input type="range" id="vel-t" min="1" max="20" value="6" style="-webkit-appearance:none;appearance:none;width:100px;height:4px;border-radius:2px;background:var(--surface);outline:none;cursor:pointer">
+        <span id="vel-t-out" style="color:var(--accent2);font-family:var(--mono);font-size:12px;min-width:30px">6</span>
+      </div>
+    </div>
+    <div style="margin-top:0.5rem;font-size:13px;color:var(--text3)">ระยะทาง s = v × t = <span id="vel-s" style="color:var(--accent2);font-family:var(--mono);font-weight:600">30</span> m</div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-teal">
+      <div class="card-label">แรงเสียดทาน</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85;margin-top:0.3rem">
+        <div>• ต้านการเคลื่อนที่ระหว่างผิวสัมผัส</div>
+        <div>• <strong style="color:var(--text)">สถิต:</strong> ก่อนวัตถุเริ่มเคลื่อนที่</div>
+        <div>• <strong style="color:var(--text)">จลน์:</strong> ขณะวัตถุเคลื่อนที่</div>
+        <div>• ผิวหยาบ → แรงเสียดทานมาก</div>
+        <div>• ลดได้ด้วย: น้ำมัน ล้อ ลูกปืน</div>
+      </div>
+    </div>
+    <div class="card card-a-amber">
+      <div class="card-label">แรงโน้มถ่วง</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85;margin-top:0.3rem">
+        <div>• ดึงดูดระหว่างมวล</div>
+        <div>• โลก g ≈ <strong style="color:var(--amber)">9.8 ≈ 10 m/s²</strong></div>
+        <div>• ดวงจันทร์ g ≈ 1.6 m/s²</div>
+        <div>• <strong style="color:var(--text)">มวล:</strong> ค่าคงที่ (kg)</div>
+        <div>• <strong style="color:var(--text)">น้ำหนัก:</strong> เปลี่ยนตาม g (N)</div>
+      </div>
+    </div>
+    <div class="card card-a-orange">
+      <div class="card-label">แรงในชีวิตประจำวัน</div>
+      <div class="card-body" style="font-size:13px;line-height:1.85;margin-top:0.3rem">
+        <div>🧲 แรงแม่เหล็ก</div>
+        <div>⚡ แรงไฟฟ้าสถิต</div>
+        <div>🌊 แรงพยุง (Buoyancy)</div>
+        <div>🔄 แรงยืดหยุ่น (สปริง)</div>
+        <div>💨 แรงต้านอากาศ</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 7: ATMOSPHERE ===== -->
+<div class="chapter-div reveal" id="atmo">
+  <div class="chapter-icon">🌤</div>
+  <div>
+    <div class="chapter-title">บทที่ 7 — บรรยากาศ</div>
+    <div class="chapter-sub">Atmosphere · ชั้นอากาศที่ห่อหุ้มโลก</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">07</span><h2 class="sec-title">ชั้นบรรยากาศและลมฟ้าอากาศ</h2></div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-teal">
+      <div class="card-label">ชั้นบรรยากาศ</div>
+      <canvas id="atmo-canvas" height="220" style="width:100%;background:var(--bg3);margin-top:0.5rem"></canvas>
+    </div>
+    <div class="card card-a-blue">
+      <div class="card-label">รายละเอียดชั้นบรรยากาศ</div>
+      <div class="table-wrap" style="margin-top:0.5rem">
+        <table class="sum-table">
+          <thead><tr><th>ชั้น</th><th>ความสูง</th><th>พิเศษ</th></tr></thead>
+          <tbody>
+            <tr><td><span class="badge badge-teal">โทรโพสเฟียร์</span></td><td>0–12 km</td><td>เมฆ ฝน ลมพายุ</td></tr>
+            <tr><td><span class="badge badge-blue">สตราโทสเฟียร์</span></td><td>12–50 km</td><td>โอโซนกั้น UV</td></tr>
+            <tr><td><span class="badge badge-purple">มีโซสเฟียร์</span></td><td>50–80 km</td><td>ดาวตกเผาไหม้</td></tr>
+            <tr><td><span class="badge badge-orange">เทอร์โมสเฟียร์</span></td><td>80–700 km</td><td>แสงออโรรา ISS</td></tr>
+            <tr><td><span class="badge badge-red">เอกโซสเฟียร์</span></td><td>&gt;700 km</td><td>ชั้นนอกสุด</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-green">
+      <div class="card-label">องค์ประกอบอากาศ</div>
+      <canvas id="air-canvas" height="130" style="width:100%;background:var(--bg3);margin-top:0.5rem"></canvas>
+      <div style="font-size:13px;color:var(--text2);line-height:1.8;margin-top:0.5rem">
+        <div><span class="badge badge-blue">N₂ 78%</span> ไนโตรเจน</div>
+        <div><span class="badge badge-teal">O₂ 21%</span> ออกซิเจน</div>
+        <div><span class="badge badge-amber">Ar 0.9%</span> อาร์กอน</div>
+        <div><span class="badge badge-orange">CO₂ 0.04%</span> คาร์บอนไดออกไซด์</div>
+      </div>
+    </div>
+    <div class="card card-a-amber">
+      <div class="card-label">ปรากฏการณ์ในบรรยากาศ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div>🌧 <strong style="color:var(--text)">ฝน:</strong> ไอน้ำควบแน่น → หยดน้ำ</div>
+        <div>❄ <strong style="color:var(--text)">หิมะ:</strong> ตกตะกอนเป็นน้ำแข็ง</div>
+        <div>⛈ <strong style="color:var(--text)">ฟ้าแลบ:</strong> ไฟฟ้าสถิตในเมฆ</div>
+        <div>🌈 <strong style="color:var(--text)">รุ้งกินน้ำ:</strong> แสงหักเหในหยดน้ำ</div>
+        <div>💨 <strong style="color:var(--text)">ลม:</strong> อากาศไหลจากความดันสูง→ต่ำ</div>
+      </div>
+    </div>
+    <div class="card card-a-red">
+      <div class="card-label">ปัญหาชั้นบรรยากาศ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div>🌡 <strong style="color:var(--red)">โลกร้อน:</strong> CO₂ สะสมมากขึ้น</div>
+        <div>☀ <strong style="color:var(--red)">โอโซนรั่ว:</strong> CFC ทำลายชั้นโอโซน</div>
+        <div>🌧 <strong style="color:var(--red)">ฝนกรด:</strong> SO₂ NOₓ</div>
+        <div>🏭 <strong style="color:var(--red)">ฝุ่น PM2.5:</strong> อนุภาคเล็กในอากาศ</div>
+        <div>✅ <strong style="color:var(--green)">แก้ไข:</strong> ลดเชื้อเพลิงฟอสซิล</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 8: SOLAR SYSTEM ===== -->
+<div class="chapter-div reveal" id="solar">
+  <div class="chapter-icon">🪐</div>
+  <div>
+    <div class="chapter-title">บทที่ 8 — ระบบสุริยะ</div>
+    <div class="chapter-sub">Solar System · ดาวเคราะห์ ดาวฤกษ์ และเอกภพ</div>
+  </div>
+</div>
+
+<section class="reveal">
+  <div class="sec-header"><span class="sec-num">08</span><h2 class="sec-title">ดาวเคราะห์และวัตถุในระบบสุริยะ</h2></div>
+
+  <!-- Solar system animation -->
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">แผนผังระบบสุริยะ (แอนิเมชัน)</div>
+    <canvas id="solar-canvas" height="200" style="width:100%;background:var(--bg3);margin-top:0.6rem"></canvas>
+  </div>
+
+  <div class="grid g2" style="margin-bottom:1rem">
+    <div class="card card-a-amber">
+      <div class="card-label">ดาวเคราะห์ 8 ดวง (เรียงจากดวงอาทิตย์)</div>
+      <div class="table-wrap" style="margin-top:0.5rem">
+        <table class="sum-table">
+          <thead><tr><th>ดาวเคราะห์</th><th>ลักษณะพิเศษ</th><th>ดาวเทียม</th></tr></thead>
+          <tbody>
+            <tr><td>☿ พุธ</td><td>ใกล้ดวงอาทิตย์ที่สุด</td><td>0</td></tr>
+            <tr><td>♀ ศุกร์</td><td>ร้อนที่สุด หมุนย้อน</td><td>0</td></tr>
+            <tr><td>🌍 โลก</td><td>มีสิ่งมีชีวิต มีน้ำ</td><td>1 (ดวงจันทร์)</td></tr>
+            <tr><td>♂ อังคาร</td><td>สีแดง CO₂ มาก</td><td>2</td></tr>
+            <tr><td>♃ พฤหัสบดี</td><td>ใหญ่ที่สุด แถบลม</td><td>95+</td></tr>
+            <tr><td>♄ เสาร์</td><td>วงแหวนน้ำแข็ง</td><td>146+</td></tr>
+            <tr><td>♅ ยูเรนัส</td><td>หมุนตะแคง</td><td>27</td></tr>
+            <tr><td>♆ เนปจูน</td><td>ไกลที่สุด ลมแรง</td><td>16</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card card-a-blue">
+      <div class="card-label">ปรากฏการณ์ดาราศาสตร์</div>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin-top:0.5rem">
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem;font-size:13px">
+          <strong style="color:var(--amber)">สุริยุปราคา</strong><span style="color:var(--text2)"> — ดวงจันทร์บังดวงอาทิตย์ ดวงจันทร์อยู่ระหว่างโลก-อาทิตย์</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem;font-size:13px">
+          <strong style="color:var(--blue)">จันทรุปราคา</strong><span style="color:var(--text2)"> — โลกบังดวงจันทร์ โลกอยู่ระหว่างอาทิตย์-จันทร์</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem;font-size:13px">
+          <strong style="color:var(--teal)">ข้างขึ้น-ข้างแรม</strong><span style="color:var(--text2)"> — ดวงจันทร์โคจรรอบโลก เปลี่ยนมุมที่ได้รับแสง</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem;font-size:13px">
+          <strong style="color:var(--green)">กลางวัน-กลางคืน</strong><span style="color:var(--text2)"> — โลกหมุนรอบตัวเอง 1 รอบ = 24 ชั่วโมง</span>
+        </div>
+        <div style="background:var(--bg3);border-radius:var(--r-sm);padding:0.65rem 0.9rem;font-size:13px">
+          <strong style="color:var(--orange)">ฤดูกาล</strong><span style="color:var(--text2)"> — โลกโคจรรอบดวงอาทิตย์ แกนโลกเอียง 23.5°</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card card-a-purple">
+      <div class="card-label">วัตถุอื่นในระบบสุริยะ</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--purple)">ดาวเคราะห์แคระ:</strong> พลูโต เซเรส</div>
+        <div><strong style="color:var(--amber)">ดาวเคราะห์น้อย:</strong> แถบระหว่างอังคาร-พฤหัส</div>
+        <div><strong style="color:var(--teal)">ดาวหาง:</strong> น้ำแข็งและฝุ่น มีหาง</div>
+        <div><strong style="color:var(--orange)">อุกกาบาต:</strong> เศษหินที่ตกสู่โลก</div>
+        <div><strong style="color:var(--blue)">ดาวเทียมธรรมชาติ:</strong> โคจรรอบดาวเคราะห์</div>
+      </div>
+    </div>
+    <div class="card card-a-teal">
+      <div class="card-label">เปรียบเทียบดาวฤกษ์และดาวเคราะห์</div>
+      <div class="compare-row" style="margin-top:0.5rem">
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--amber)">☀ ดาวฤกษ์</div>
+          <div class="compare-body">
+            <div>แผ่แสงเอง</div>
+            <div>เป็นก๊าซร้อน</div>
+            <div>สังเคราะห์ He จาก H</div>
+            <div>ดวงอาทิตย์ = ดาวฤกษ์</div>
+          </div>
+        </div>
+        <div class="compare-col">
+          <div class="compare-title" style="color:var(--blue)">🌍 ดาวเคราะห์</div>
+          <div class="compare-body">
+            <div>สะท้อนแสงดาวฤกษ์</div>
+            <div>แข็งหรือก๊าซ</div>
+            <div>โคจรรอบดาวฤกษ์</div>
+            <div>ไม่สร้างพลังงานเอง</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card card-a-orange">
+      <div class="card-label">หน่วยดาราศาสตร์</div>
+      <div style="font-size:13px;color:var(--text2);line-height:1.85;margin-top:0.3rem">
+        <div><strong style="color:var(--orange)">AU</strong> = ระยะโลก-อาทิตย์ ≈ 1.5×10⁸ km</div>
+        <div><strong style="color:var(--orange)">ปีแสง</strong> = ระยะที่แสงเดินใน 1 ปี ≈ 9.46×10¹² km</div>
+        <div><strong style="color:var(--orange)">พาร์เซก</strong> = 3.26 ปีแสง</div>
+        <hr class="div">
+        <div><strong style="color:var(--text)">เอกภพ:</strong> กาแล็กซี่ → กลุ่มกาแล็กซี่ → เอกภพ</div>
+        <div>ทางช้างเผือก = กาแล็กซี่ของเรา</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SUMMARY ===== -->
+<section id="summary" class="reveal">
+  <div class="sec-header"><span class="sec-num">สรุป</span><h2 class="sec-title">ตารางสรุปสูตรและข้อมูลสำคัญ</h2></div>
+  <div class="table-wrap">
+    <table class="sum-table">
+      <thead><tr><th>บท</th><th>สูตร / ข้อมูลสำคัญ</th><th>หน่วย</th><th>หมายเหตุ</th></tr></thead>
+      <tbody>
+        <tr><td>การสังเคราะห์แสง</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">6CO₂ + 6H₂O + แสง → C₆H₁₂O₆ + 6O₂</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">คลอโรพลาสต์</td></tr>
+        <tr><td>การหายใจเซลล์</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">ไมโทคอนเดรีย</td></tr>
+        <tr><td>ความเร็ว</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">v = s / t</span></td><td>m/s</td><td style="font-size:12px;color:var(--text3)">s=ระยะทาง, t=เวลา</td></tr>
+        <tr><td>แรง (กฎข้อ 2)</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">F = m × a</span></td><td>N</td><td style="font-size:12px;color:var(--text3)">m=kg, a=m/s²</td></tr>
+        <tr><td>น้ำหนัก</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">W = m × g</span></td><td>N</td><td style="font-size:12px;color:var(--text3)">g = 10 m/s²</td></tr>
+        <tr><td>อาณาจักรสิ่งมีชีวิต</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">Monera · Protista · Fungi · Plantae · Animalia</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">5 อาณาจักร</td></tr>
+        <tr><td>สนิมเหล็ก</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">4Fe + 3O₂ → 2Fe₂O₃</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">เปลี่ยนแปลงทางเคมี</td></tr>
+        <tr><td>สะเทิน</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">กรด + เบส → เกลือ + น้ำ</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">pH = 7</td></tr>
+        <tr><td>โทรโพสเฟียร์</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">0 – 12 km</span></td><td>km</td><td style="font-size:12px;color:var(--text3)">เมฆ ฝน พายุ</td></tr>
+        <tr><td>ดาวเคราะห์ 8 ดวง</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">พุธ ศุกร์ โลก อังคาร พฤหัส เสาร์ ยูเรนัส เนปจูน</span></td><td>—</td><td style="font-size:12px;color:var(--text3)">เรียงจากดวงอาทิตย์</td></tr>
+        <tr><td>โลกหมุนรอบตัวเอง</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">1 รอบ = 24 ชั่วโมง</span></td><td>h</td><td style="font-size:12px;color:var(--text3)">กลางวัน-กลางคืน</td></tr>
+        <tr><td>โลกโคจรรอบอาทิตย์</td><td><span style="font-family:var(--mono);font-size:12px;color:var(--accent2)">1 รอบ = 365.25 วัน</span></td><td>วัน</td><td style="font-size:12px;color:var(--text3)">4 ฤดูกาล</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== PROBLEMS ===== -->
+<section id="problems" class="reveal">
+  <div class="sec-header"><span class="sec-num">โจทย์</span><h2 class="sec-title">ตัวอย่างโจทย์พร้อมเฉลย</h2></div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 1 · เซลล์</span>
+      <span class="problem-q">จงระบุว่าโครงสร้างใดพบในเซลล์พืชแต่ไม่พบในเซลล์สัตว์ และโครงสร้างใดพบในทั้งสองชนิด</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="step"><div class="step-num">1</div><div class="step-text"><strong style="color:var(--green)">พบเฉพาะในเซลล์พืช:</strong> ผนังเซลล์, คลอโรพลาสต์, แวคิวโอลขนาดใหญ่</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text"><strong style="color:var(--blue)">พบในทั้งสองชนิด:</strong> เยื่อหุ้มเซลล์, นิวเคลียส, ไซโทพลาซึม, ไมโทคอนเดรีย, ไรโบโซม</div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">พืชพิเศษ: ผนังเซลล์ คลอโรพลาสต์ แวคิวโอลใหญ่ | ร่วมกัน: เยื่อหุ้ม นิวเคลียส ไมโทคอนเดรีย</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 2 · แรง</span>
+      <span class="problem-q">รถยนต์วิ่งด้วยความเร็ว 72 km/h เป็นเวลา 2 ชั่วโมง จงหาระยะทางที่รถวิ่งได้ในหน่วย km และ m</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">v = 72 km/h &nbsp;|&nbsp; t = 2 h</div>
+      <div class="step"><div class="step-num">1</div><div class="step-text">ระยะทาง s = v × t = 72 × 2 = <strong style="color:var(--accent2)">144 km</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">แปลงหน่วย: 144 km = 144 × 1000 = <strong style="color:var(--accent2)">144,000 m</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">s = 144 km = 144,000 m</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 3 · แรงและน้ำหนัก</span>
+      <span class="problem-q">วัตถุมีมวล 5 kg จงหา (ก) น้ำหนักบนโลก (g = 10 m/s²) (ข) น้ำหนักบนดวงจันทร์ (g = 1.6 m/s²) (ค) มวลบนดวงจันทร์</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="given-box">m = 5 kg &nbsp;|&nbsp; g_โลก = 10 m/s² &nbsp;|&nbsp; g_จันทร์ = 1.6 m/s²</div>
+      <div class="step"><div class="step-num">ก</div><div class="step-text">W_โลก = m × g = 5 × 10 = <strong style="color:var(--accent2)">50 N</strong></div></div>
+      <div class="step"><div class="step-num">ข</div><div class="step-text">W_จันทร์ = m × g_จันทร์ = 5 × 1.6 = <strong style="color:var(--accent2)">8 N</strong></div></div>
+      <div class="step"><div class="step-num">ค</div><div class="step-text">มวลไม่เปลี่ยนแปลง = <strong style="color:var(--accent2)">5 kg</strong> เท่าเดิม (มวล ≠ น้ำหนัก)</div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">W_โลก = 50 N | W_จันทร์ = 8 N | มวล = 5 kg เท่าเดิม</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 4 · สาร</span>
+      <span class="problem-q">จงจำแนกการเปลี่ยนแปลงต่อไปนี้ว่าเป็นทางกายภาพหรือเคมี: (ก) น้ำแข็งละลาย (ข) กระดาษไหม้ (ค) น้ำตาลละลายในน้ำ (ง) นมบูด (จ) แก้วแตก</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="step"><div class="step-num">ก</div><div class="step-text">น้ำแข็งละลาย → <span class="badge badge-blue">กายภาพ</span> (เปลี่ยนสถานะ กลับเป็นน้ำแข็งได้)</div></div>
+      <div class="step"><div class="step-num">ข</div><div class="step-text">กระดาษไหม้ → <span class="badge badge-red">เคมี</span> (เกิดเขม่า CO₂ H₂O ไม่กลับเป็นกระดาษได้)</div></div>
+      <div class="step"><div class="step-num">ค</div><div class="step-text">น้ำตาลละลายในน้ำ → <span class="badge badge-blue">กายภาพ</span> (ระเหยน้ำออกได้น้ำตาลคืน)</div></div>
+      <div class="step"><div class="step-num">ง</div><div class="step-text">นมบูด → <span class="badge badge-red">เคมี</span> (แบคทีเรียย่อยสลาย เกิดสารใหม่)</div></div>
+      <div class="step"><div class="step-num">จ</div><div class="step-text">แก้วแตก → <span class="badge badge-blue">กายภาพ</span> (รูปร่างเปลี่ยน แต่ยังเป็นแก้วเหมือนเดิม)</div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">กายภาพ: ก ค จ | เคมี: ข ง</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 5 · ระบบนิเวศ</span>
+      <span class="problem-q">จงเขียนห่วงโซ่อาหารจาก: แมว งู กบ แมลง หญ้า แล้วระบุว่าสิ่งมีชีวิตแต่ละชนิดเป็น ผู้ผลิต / ผู้บริโภคลำดับใด</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="step"><div class="step-num">1</div><div class="step-text">จัดลำดับห่วงโซ่อาหาร:<br><strong style="color:var(--green)">หญ้า</strong> → <strong style="color:var(--teal)">แมลง</strong> → <strong style="color:var(--blue)">กบ</strong> → <strong style="color:var(--purple)">งู</strong> → <strong style="color:var(--red)">แมว</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">
+        หญ้า = <span class="badge badge-green">ผู้ผลิต</span><br>
+        แมลง = <span class="badge badge-teal">ผู้บริโภคลำดับ 1</span><br>
+        กบ = <span class="badge badge-blue">ผู้บริโภคลำดับ 2</span><br>
+        งู = <span class="badge badge-purple">ผู้บริโภคลำดับ 3</span><br>
+        แมว = <span class="badge badge-red">ผู้บริโภคลำดับ 4</span>
+      </div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">หญ้า → แมลง → กบ → งู → แมว</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 6 · ดาราศาสตร์</span>
+      <span class="problem-q">จงอธิบายว่า สุริยุปราคา และ จันทรุปราคา เกิดขึ้นได้อย่างไร และแตกต่างกันอย่างไร</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="step"><div class="step-num">1</div><div class="step-text"><strong style="color:var(--amber)">สุริยุปราคา:</strong><br>ดวงจันทร์เคลื่อนที่มาอยู่ระหว่างโลกและดวงอาทิตย์ บังแสงอาทิตย์ไม่ให้ตกถึงโลก<br>ลำดับ: <strong>ดวงอาทิตย์ → ดวงจันทร์ → โลก</strong></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text"><strong style="color:var(--blue)">จันทรุปราคา:</strong><br>โลกเคลื่อนที่มาอยู่ระหว่างดวงอาทิตย์และดวงจันทร์ เงาของโลกทาบดวงจันทร์<br>ลำดับ: <strong>ดวงอาทิตย์ → โลก → ดวงจันทร์</strong></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-text">ความต่าง: สุริยุปราคา — ดวงจันทร์บัง, เห็นบางส่วนของโลก | จันทรุปราคา — โลกบัง, เห็นได้ทั้งซีกโลก</div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">สุริยุปราคา: อาทิตย์→จันทร์→โลก | จันทรุปราคา: อาทิตย์→โลก→จันทร์</div></div>
+    </div>
+  </div>
+
+  <div class="problem">
+    <div class="problem-head" onclick="tp(this)">
+      <span class="problem-num">โจทย์ 7 · กรด-เบส</span>
+      <span class="problem-q">สาร A มี pH = 3, สาร B มี pH = 7, สาร C มี pH = 11 จงระบุว่าแต่ละสารเป็น กรด เบส หรือกลาง และถ้าหยดลิตมัสสีน้ำเงินลงในสาร A จะเกิดอะไรขึ้น</span>
+      <span class="toggle-icon">＋</span>
+    </div>
+    <div class="problem-body">
+      <div class="step"><div class="step-num">1</div><div class="step-text">
+        สาร A (pH 3) = <span class="badge badge-red">กรด</span> (pH &lt; 7)<br>
+        สาร B (pH 7) = <span class="badge badge-green">กลาง</span> (pH = 7)<br>
+        สาร C (pH 11) = <span class="badge badge-blue">เบส</span> (pH &gt; 7)
+      </div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-text">สาร A เป็นกรด → ลิตมัสน้ำเงินเปลี่ยนเป็น<strong style="color:var(--red)">สีแดง</strong></div></div>
+      <div class="answer-box"><div class="answer-label">คำตอบ</div><div class="answer-val">A=กรด, B=กลาง, C=เบส | ลิตมัสน้ำเงิน+สาร A → เปลี่ยนเป็นสีแดง</div></div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <div style="max-width:1100px;margin:0 auto;padding:0 1.5rem">
+    <div style="margin-bottom:0.5rem;font-size:14px;color:var(--text2)">วิทยาศาสตร์ ม.1 · สรุปครบทุกบท</div>
+    <div style="color:var(--text3);font-family:var(--mono);font-size:12px">Science M.1 Reference · Claude</div>
+  </div>
+</footer>
+</div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+function tp(h){const b=h.nextElementSibling,ic=h.querySelector('.toggle-icon');ic.textContent=b.classList.toggle('open')?'－':'＋';}
+
+function sc(id,h){
+  const c=document.getElementById(id),dpr=window.devicePixelRatio||1;
+  const p=c.parentElement,pw=p.clientWidth-48;
+  c.width=Math.floor(pw*dpr);c.height=Math.floor(h*dpr);c.style.width=pw+'px';c.style.height=h+'px';
+  const ctx=c.getContext('2d');ctx.scale(dpr,dpr);return{c,ctx,W:pw,H:h};
+}
+
+/* ===== CELL DIAGRAM ===== */
+let cellMode='plant';
+function drawCell(){
+  const{ctx,W,H}=sc('cell-canvas',220);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const cx=W/2,cy=H/2,rx=W*0.38,ry=H*0.4;
+  if(cellMode==='plant'){
+    // cell wall
+    ctx.strokeStyle='rgba(86,211,100,0.5)';ctx.lineWidth=6;
+    ctx.strokeRect(cx-rx-3,cy-ry-3,rx*2+6,ry*2+6);
+    // cell membrane
+    ctx.strokeStyle='rgba(63,185,224,0.6)';ctx.lineWidth=2;
+    ctx.strokeRect(cx-rx,cy-ry,rx*2,ry*2);
+    ctx.fillStyle='rgba(63,185,224,0.03)';ctx.fillRect(cx-rx,cy-ry,rx*2,ry*2);
+    // vacuole
+    ctx.fillStyle='rgba(88,166,255,0.15)';ctx.strokeStyle='rgba(88,166,255,0.4)';ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.ellipse(cx+rx*0.15,cy-ry*0.05,rx*0.38,ry*0.42,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='rgba(88,166,255,0.5)';ctx.font='11px Sarabun,sans-serif';ctx.textAlign='center';ctx.fillText('แวคิวโอล',cx+rx*0.15,cy-ry*0.05+4);
+    // nucleus
+    ctx.fillStyle='rgba(188,140,255,0.25)';ctx.strokeStyle='rgba(188,140,255,0.6)';ctx.lineWidth=2;
+    ctx.beginPath();ctx.ellipse(cx-rx*0.2,cy+ry*0.05,rx*0.22,ry*0.26,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='rgba(188,140,255,0.7)';ctx.fillText('นิวเคลียส',cx-rx*0.2,cy+ry*0.05+4);
+    // chloroplasts
+    [[cx+rx*0.15,cy+ry*0.3],[cx-rx*0.4,cy-ry*0.3],[cx+rx*0.4,cy-ry*0.25]].forEach(([px,py])=>{
+      ctx.fillStyle='rgba(86,211,100,0.4)';ctx.strokeStyle='rgba(86,211,100,0.7)';ctx.lineWidth=1;
+      ctx.beginPath();ctx.ellipse(px,py,16,9,0.3,0,Math.PI*2);ctx.fill();ctx.stroke();
+    });
+    ctx.fillStyle='rgba(86,211,100,0.7)';ctx.fillText('คลอโรพลาสต์',cx+rx*0.15,cy+ry*0.38);
+    // mitochondria
+    ctx.fillStyle='rgba(232,168,56,0.3)';ctx.strokeStyle='rgba(232,168,56,0.6)';ctx.lineWidth=1;
+    ctx.beginPath();ctx.ellipse(cx-rx*0.45,cy+ry*0.28,12,7,-0.2,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='rgba(232,168,56,0.7)';ctx.fillText('ไมโทคอนเดรีย',cx-rx*0.45,cy+ry*0.38);
+    // labels
+    ctx.fillStyle='rgba(86,211,100,0.7)';ctx.textAlign='left';ctx.fillText('ผนังเซลล์',4,14);
+    ctx.fillStyle='rgba(63,185,224,0.7)';ctx.fillText('เยื่อหุ้มเซลล์',4,28);
+    document.getElementById('cell-mode-label').textContent='กำลังแสดง: เซลล์พืช — คลิกเพื่อดูเซลล์สัตว์';
+  } else {
+    // animal cell — oval
+    ctx.fillStyle='rgba(88,166,255,0.04)';ctx.strokeStyle='rgba(88,166,255,0.5)';ctx.lineWidth=2.5;
+    ctx.beginPath();ctx.ellipse(cx,cy,rx,ry*0.85,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    // nucleus
+    ctx.fillStyle='rgba(188,140,255,0.3)';ctx.strokeStyle='rgba(188,140,255,0.7)';ctx.lineWidth=2;
+    ctx.beginPath();ctx.ellipse(cx-rx*0.1,cy,rx*0.28,ry*0.32,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='rgba(188,140,255,0.8)';ctx.font='11px Sarabun,sans-serif';ctx.textAlign='center';
+    ctx.fillText('นิวเคลียส',cx-rx*0.1,cy+4);
+    // mitochondria
+    [[cx+rx*0.35,cy-ry*0.3],[cx+rx*0.5,cy+ry*0.2],[cx-rx*0.45,cy-ry*0.2]].forEach(([px,py])=>{
+      ctx.fillStyle='rgba(232,168,56,0.35)';ctx.strokeStyle='rgba(232,168,56,0.7)';ctx.lineWidth=1;
+      ctx.beginPath();ctx.ellipse(px,py,13,7,0.4,0,Math.PI*2);ctx.fill();ctx.stroke();
+    });
+    ctx.fillStyle='rgba(232,168,56,0.7)';ctx.fillText('ไมโทคอนเดรีย',cx+rx*0.45,cy+ry*0.32);
+    // vacuoles small
+    [[cx-rx*0.3,cy+ry*0.35],[cx+rx*0.15,cy+ry*0.45]].forEach(([px,py])=>{
+      ctx.fillStyle='rgba(88,166,255,0.2)';ctx.strokeStyle='rgba(88,166,255,0.4)';ctx.lineWidth=1;
+      ctx.beginPath();ctx.arc(px,py,7,0,Math.PI*2);ctx.fill();ctx.stroke();
+    });
+    ctx.fillStyle='rgba(88,166,255,0.5)';ctx.fillText('แวคิวโอล (เล็ก)',cx-rx*0.1,cy+ry*0.55);
+    ctx.fillStyle='rgba(88,166,255,0.6)';ctx.textAlign='left';ctx.fillText('เยื่อหุ้มเซลล์',4,14);
+    ctx.fillStyle='rgba(248,81,73,0.5)';ctx.fillText('ไม่มี: ผนังเซลล์, คลอโรพลาสต์',4,H-8);
+    document.getElementById('cell-mode-label').textContent='กำลังแสดง: เซลล์สัตว์ — คลิกเพื่อดูเซลล์พืช';
+  }
+  ctx.textAlign='left';
+}
+document.getElementById('cell-canvas').addEventListener('click',()=>{
+  cellMode=cellMode==='plant'?'animal':'plant';drawCell();
+});
+
+/* ===== FOOD CHAIN ===== */
+function drawFoodChain(){
+  const{ctx,W,H}=sc('food-chain-canvas',130);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const items=[{l:'หญ้า',c:'#3fb950',e:'🌱'},{l:'ตั๊กแตน',c:'#e8a838',e:'🦗'},{l:'กบ',c:'#3fb9e0',e:'🐸'},{l:'งู',c:'#bc8cff',e:'🐍'},{l:'นกอินทรี',c:'#f85149',e:'🦅'}];
+  const n=items.length,bw=Math.min(90,W/n-8),bh=50,y=H/2-bh/2;
+  const gap=(W-bw*n)/(n+1);
+  items.forEach((it,i)=>{
+    const x=gap+i*(bw+gap);
+    ctx.fillStyle=it.c+'22';ctx.strokeStyle=it.c+'88';ctx.lineWidth=1.5;
+    ctx.beginPath();ctx.roundRect(x,y,bw,bh,6);ctx.fill();ctx.stroke();
+    ctx.font='18px sans-serif';ctx.textAlign='center';ctx.fillText(it.e,x+bw/2,y+26);
+    ctx.fillStyle=it.c;ctx.font='11px Sarabun,sans-serif';ctx.fillText(it.l,x+bw/2,y+42);
+    if(i<n-1){
+      const ax=x+bw+4,ay=H/2;
+      ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='16px sans-serif';ctx.fillText('→',ax,ay+6);
+    }
+  });
+  ctx.textAlign='left';
+}
+
+/* ===== PARTICLE STATE ===== */
+function drawState(){
+  const{ctx,W,H}=sc('state-canvas',120);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const bw=W/3-6,bh=H-24,labels=[['ของแข็ง','#58a6ff'],['ของเหลว','#3fb9e0'],['แก๊ส','#ff9500']];
+  const densities=[0.88,0.62,0.25];
+  labels.forEach(([label,col],bi)=>{
+    const bx=4+bi*(bw+4);
+    ctx.fillStyle=col+'11';ctx.strokeStyle=col+'44';ctx.lineWidth=1;
+    ctx.beginPath();ctx.roundRect(bx,4,bw,bh,4);ctx.fill();ctx.stroke();
+    // particles
+    const cols2=bi===0?4:bi===1?3:2,rows=bi===0?4:bi===1?3:2;
+    const pd=bi===0?18:bi===1?22:30;
+    const sx=bx+bw/2-(cols2-1)*pd/2,sy=4+bh/2-(rows-1)*pd/2;
+    for(let r=0;r<rows;r++){
+      for(let c=0;c<cols2;c++){
+        const px=sx+c*pd+(Math.random()-0.5)*(bi===2?12:bi===1?5:0);
+        const py=sy+r*pd+(Math.random()-0.5)*(bi===2?10:bi===1?4:0);
+        ctx.fillStyle=col;ctx.beginPath();ctx.arc(px,py,bi===0?5:6,0,Math.PI*2);ctx.fill();
+      }
+    }
+    ctx.fillStyle=col;ctx.font='11px Sarabun,sans-serif';ctx.textAlign='center';
+    ctx.fillText(label,bx+bw/2,H-5);
+  });
+  ctx.textAlign='left';
+}
+
+/* ===== ATMOSPHERE ===== */
+function drawAtmo(){
+  const{ctx,W,H}=sc('atmo-canvas',220);
+  ctx.fillStyle='#0d1117';ctx.fillRect(0,0,W,H);
+  const layers=[
+    {name:'โทรโพสเฟียร์',h:0.22,col:'#3fb9e0',sub:'0–12 km · เมฆ ฝน'},
+    {name:'สตราโทสเฟียร์',h:0.22,col:'#58a6ff',sub:'12–50 km · โอโซน'},
+    {name:'มีโซสเฟียร์',h:0.18,col:'#bc8cff',sub:'50–80 km · ดาวตก'},
+    {name:'เทอร์โมสเฟียร์',h:0.22,col:'#f778ba',sub:'80–700 km · ออโรรา'},
+    {name:'เอกโซสเฟียร์',h:0.16,col:'rgba(255,255,255,0.15)',sub:'> 700 km'},
+  ];
+  let y=H;
+  layers.forEach(l=>{
+    const lh=l.h*H;y-=lh;
+    ctx.fillStyle=l.col+'22';ctx.strokeStyle=l.col+'55';ctx.lineWidth=1;
+    ctx.fillRect(0,y,W,lh);ctx.strokeRect(0,y,W,lh);
+    ctx.fillStyle=l.col;ctx.font='bold 12px Sarabun,sans-serif';ctx.fillText(l.name,8,y+14);
+    ctx.fillStyle='rgba(255,255,255,0.35)';ctx.font='11px Sarabun,sans-serif';ctx.fillText(l.sub,8,y+28);
+  });
+  // earth
+  ctx.fillStyle='rgba(63,185,80,0.3)';ctx.fillRect(0,H-8,W,8);
+  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='11px Sarabun,sans-serif';ctx.fillText('พื้นโลก',4,H-1);
+}
+
+/* ===== AIR COMPOSITION PIE ===== */
+function drawAir(){
+  const{ctx,W,H}=sc('air-canvas',130);
+  ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  const cx=55,cy=H/2,r=46;
+  const slices=[{p:0.78,c:'#58a6ff',l:'N₂ 78%'},{p:0.21,c:'#3fb9e0',l:'O₂ 21%'},{p:0.009,c:'#e8a838',l:'Ar'},{p:0.001,c:'#ff9500',l:'CO₂'}];
+  let a=-Math.PI/2;
+  slices.forEach(s=>{
+    const ea=a+s.p*Math.PI*2;
+    ctx.fillStyle=s.c;ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,r,a,ea);ctx.closePath();ctx.fill();
+    a=ea;
+  });
+  ctx.fillStyle='rgba(255,255,255,0.1)';ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.stroke();
+  // legend
+  slices.forEach((s,i)=>{
+    ctx.fillStyle=s.c;ctx.fillRect(W*0.55,H*0.12+i*24,12,12);
+    ctx.fillStyle='rgba(255,255,255,0.6)';ctx.font='11px Sarabun,sans-serif';ctx.fillText(s.l,W*0.55+16,H*0.12+i*24+10);
+  });
+}
+
+/* ===== SOLAR SYSTEM ===== */
+const planets=[
+  {name:'พุธ',r:4,orb:40,col:'#aaa',speed:0.047},
+  {name:'ศุกร์',r:6,orb:60,col:'#e8a838',speed:0.035},
+  {name:'โลก',r:7,orb:82,col:'#3fb9e0',speed:0.030},
+  {name:'อังคาร',r:5,orb:105,col:'#f85149',speed:0.024},
+  {name:'พฤหัสฯ',r:14,orb:145,col:'#ff9500',speed:0.013},
+  {name:'เสาร์',r:12,orb:188,col:'#e8c87a',speed:0.010},
+  {name:'ยูเรนัส',r:9,orb:225,col:'#56d364',speed:0.007},
+  {name:'เนปจูน',r:8,orb:262,col:'#58a6ff',speed:0.005},
+];
+let solarT=0,solarRaf;
+function drawSolar(){
+  const c=document.getElementById('solar-canvas');
+  const dpr=window.devicePixelRatio||1;
+  const pw=c.parentElement.clientWidth-48;
+  if(c.width!==Math.floor(pw*dpr)){c.width=Math.floor(pw*dpr);c.height=Math.floor(200*dpr);c.style.width=pw+'px';c.style.height='200px';c.getContext('2d').scale(dpr,dpr);}
+  const ctx=c.getContext('2d');const W=pw,H=200,cx=W/2,cy=H/2;
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#0d1117';ctx.fillRect(0,0,W,H);
+  // stars
+  if(!drawSolar.stars){drawSolar.stars=Array.from({length:60},()=>({x:Math.random()*W,y:Math.random()*H,s:Math.random()*1.5+0.5}));}
+  drawSolar.stars.forEach(s=>{ctx.fillStyle='rgba(255,255,255,0.3)';ctx.beginPath();ctx.arc(s.x,s.y,s.s,0,Math.PI*2);ctx.fill();});
+  // sun
+  const sg=ctx.createRadialGradient(cx,cy,0,cx,cy,22);
+  sg.addColorStop(0,'#fff9e0');sg.addColorStop(0.4,'#ffcc00');sg.addColorStop(1,'rgba(255,160,0,0)');
+  ctx.fillStyle=sg;ctx.beginPath();ctx.arc(cx,cy,22,0,Math.PI*2);ctx.fill();
+  // scale — fit all orbits
+  const maxOrb=Math.max(...planets.map(p=>p.orb));
+  const scale=Math.min((W/2-20)/maxOrb,(H/2-20)/maxOrb);
+  planets.forEach(p=>{
+    const orb=p.orb*scale;
+    // orbit ring
+    ctx.strokeStyle='rgba(255,255,255,0.06)';ctx.lineWidth=1;ctx.beginPath();ctx.arc(cx,cy,orb,0,Math.PI*2);ctx.stroke();
+    // planet
+    const ang=solarT*p.speed;
+    const px2=cx+Math.cos(ang)*orb,py2=cy+Math.sin(ang)*orb;
+    ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(px2,py2,p.r*scale*0.9,0,Math.PI*2);ctx.fill();
+    // saturn ring
+    if(p.name==='เสาร์'){
+      ctx.strokeStyle='rgba(232,200,122,0.5)';ctx.lineWidth=3;ctx.beginPath();
+      ctx.ellipse(px2,py2,p.r*scale*1.9,p.r*scale*0.7,ang,0,Math.PI*2);ctx.stroke();
+    }
+    // label
+    if(scale>0.7){
+      ctx.fillStyle='rgba(255,255,255,0.5)';ctx.font='10px Sarabun,sans-serif';ctx.textAlign='center';
+      ctx.fillText(p.name,px2,py2+p.r*scale+12);
+    }
+  });
+  ctx.textAlign='left';
+  solarT+=0.8;solarRaf=requestAnimationFrame(drawSolar);
+}
+
+/* ===== MOTION CANVAS ===== */
+let motionT=0,motionRaf;
+function drawMotion(){
+  const v=+document.getElementById('vel-v').value;
+  const t=+document.getElementById('vel-t').value;
+  document.getElementById('vel-s').textContent=v*t;
+  const c=document.getElementById('motion-canvas');
+  const dpr=window.devicePixelRatio||1;
+  const pw=c.parentElement.clientWidth-48;
+  if(c.width!==Math.floor(pw*dpr)){c.width=Math.floor(pw*dpr);c.height=Math.floor(120*dpr);c.style.width=pw+'px';c.style.height='120px';c.getContext('2d').scale(dpr,dpr);}
+  const ctx=c.getContext('2d');const W=pw,H=120;
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#1c2230';ctx.fillRect(0,0,W,H);
+  // road
+  ctx.fillStyle='rgba(255,255,255,0.05)';ctx.fillRect(0,H*0.55,W,H*0.25);
+  ctx.strokeStyle='rgba(255,255,255,0.15)';ctx.setLineDash([20,15]);ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(0,H*0.67);ctx.lineTo(W,H*0.67);ctx.stroke();ctx.setLineDash([]);
+  // car
+  const cx2=(motionT%(W+60))-30;
+  ctx.fillStyle='#3fb9e0';ctx.beginPath();ctx.roundRect(cx2,H*0.4,60,28,6);ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.beginPath();ctx.roundRect(cx2+10,H*0.44,20,12,3);ctx.fill();
+  // wheels
+  [cx2+12,cx2+42].forEach(wx=>{ctx.fillStyle='#333';ctx.beginPath();ctx.arc(wx,H*0.55+6,8,0,Math.PI*2);ctx.fill();ctx.fillStyle='#666';ctx.beginPath();ctx.arc(wx,H*0.55+6,4,0,Math.PI*2);ctx.fill();});
+  // speed label
+  ctx.fillStyle='rgba(255,255,255,0.4)';ctx.font='12px JetBrains Mono,monospace';ctx.fillText(v+' m/s',cx2+4,H*0.38);
+  motionT+=v*0.5;requestAnimationFrame(drawMotion);
+}
+document.getElementById('vel-v').addEventListener('input',function(){document.getElementById('vel-v-out').textContent=this.value;document.getElementById('vel-s').textContent=this.value * +document.getElementById('vel-t').value;});
+document.getElementById('vel-t').addEventListener('input',function(){document.getElementById('vel-t-out').textContent=this.value;document.getElementById('vel-s').textContent=+document.getElementById('vel-v').value * this.value;});
+
+function initAll(){
+  drawCell();drawFoodChain();drawState();drawAtmo();drawAir();drawSolar();drawMotion();
+}
+window.addEventListener('resize',()=>{drawCell();drawFoodChain();drawState();drawAtmo();drawAir();});
+initAll();
+</script>
+</body>
+</html>
+
